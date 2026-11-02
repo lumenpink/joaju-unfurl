@@ -18,6 +18,9 @@
 //! assert_eq!(meta.domain, "example.org");
 //! ```
 
+/// Canonical SemVer version of the crate.
+pub const VERSION: &str = env!("CARGO_PKG_VERSION");
+
 use reqwest::Url;
 use scraper::{Html, Selector};
 use serde::{Deserialize, Serialize};
