@@ -1,6 +1,6 @@
 [package]
 name = "joaju-unfurl"
-version = "0.2.0-dev.41+20261104.a507104"
+version = "0.2.0-dev.42+20261104.e3cb44d"
 edition = "2021"
 description = "A fast and secure Rust library for OpenGraph metadata extraction with SSRF protection and visual card rendering"
 license = "Apache-2.0"

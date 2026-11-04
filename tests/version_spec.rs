@@ -50,4 +50,8 @@ fn test_ci_workflow_no_jq_and_deduplicated_registry() {
         ci_yaml.contains("cargo publish --registry lumen"),
         "CI workflow must publish to registry lumen"
     );
+    assert!(
+        ci_yaml.contains("Publish Canonical Crate"),
+        "CI workflow step name must be Canonical"
+    );
 }
