@@ -18,6 +18,10 @@ fn test_ci_workflow_kombinat_notification_and_no_codeberg() {
         "CI workflow must notify Kombinat cascade daemon on release"
     );
     assert!(
+        ci_yaml.contains("http://172.17.0.1:4040/api/cascade/dispatch"),
+        "CI workflow must include docker bridge fallback for Kombinat"
+    );
+    assert!(
         !ci_yaml.contains("codeberg.org/api/v1/repos"),
         "CI workflow must not contain legacy Codeberg dispatch"
     );
@@ -29,6 +33,10 @@ fn test_ci_workflow_no_jq_and_deduplicated_registry() {
     assert!(
         !ci_yaml.contains("jq "),
         "CI workflow must not depend on jq"
+    );
+    assert!(
+        ci_yaml.contains("python3 -c"),
+        "CI workflow must extract version via native python"
     );
     assert!(
         !ci_yaml.contains("[registries.gambi]"),
