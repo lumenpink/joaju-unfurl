@@ -22,3 +22,24 @@ fn test_ci_workflow_kombinat_notification_and_no_codeberg() {
         "CI workflow must not contain legacy Codeberg dispatch"
     );
 }
+
+#[test]
+fn test_ci_workflow_no_jq_and_deduplicated_registry() {
+    let ci_yaml = std::fs::read_to_string(".forgejo/workflows/ci.yml").expect("ci.yml must exist");
+    assert!(
+        !ci_yaml.contains("jq "),
+        "CI workflow must not depend on jq"
+    );
+    assert!(
+        !ci_yaml.contains("[registries.gambi]"),
+        "CI workflow must not declare duplicate gambi registry"
+    );
+    assert!(
+        !ci_yaml.contains("Sovereign"),
+        "CI workflow must purge imperialist terminology"
+    );
+    assert!(
+        ci_yaml.contains("cargo publish --registry lumen"),
+        "CI workflow must publish to registry lumen"
+    );
+}
