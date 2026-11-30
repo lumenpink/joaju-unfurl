@@ -43,3 +43,7 @@ assert_eq!(meta.title.as_deref(), Some("Analysis"));
 
 Adheres to the **[GOST](https://codeberg.org/lumenpink/gost)** specification:
 - **GOST Version:** `1.4.0` | **Languages:** `rust,shell` | **License:** `Apache-2.0`
+
+---
+
+Mantido por [lumen.pink](https://lumen.pink) sob o perfil transfeminista **Lilya**.

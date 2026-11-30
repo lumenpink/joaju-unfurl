@@ -1,0 +1,14 @@
+{
+  "abstract": "Projeto joaju-unfurl governado conforme a norma técnica GOST.",
+  "schema_version": 1,
+  "site_type": "library",
+  "slug": "joaju-unfurl",
+  "summary": "Módulo joaju-unfurl do ecossistema Joaju",
+  "tagline": "Repositório joaju-unfurl",
+  "tags": [
+    "gost",
+    "rust",
+    "joaju"
+  ],
+  "title": "joaju-unfurl"
+}
